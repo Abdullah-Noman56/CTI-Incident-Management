@@ -93,7 +93,7 @@ Retrieves incidents discovered within a specified date range with temporal analy
 /api/q1?start=2024-08-01&end=2024-10-01
 ```
 
-![Query 1 Screenshot](demo/q1-date-range.png)
+![Query 1 Screenshot](demo/q1.png)
 
 ---
 
@@ -116,7 +116,7 @@ Comprehensive incident analysis with multiple joins across:
 /api/q2?country=Sweden&severity=High
 ```
 
-![Query 2 Screenshot](demo/q2-country-severity.png)
+![Query 2 Screenshot](demo/q2.png)
 
 ---
 
@@ -139,7 +139,7 @@ Identifies top-performing incident responders using advanced window functions:
 /api/q3?top_n=5
 ```
 
-![Query 3 Screenshot](demo/q3-top-responders.png)
+![Query 3 Screenshot](demo/q3.png)
 
 ---
 
@@ -161,7 +161,7 @@ Finds security team members who have performed EVERY type of action in incident 
 /api/q4
 ```
 
-![Query 4 Screenshot](demo/q4-versatile-responders.png)
+![Query 4 Screenshot](demo/q4.png)
 
 ---
 
@@ -184,7 +184,7 @@ Analyzes organizations based on incident severity distribution using conditional
 /api/q5?min_critical=1
 ```
 
-![Query 5 Screenshot](demo/q5-critical-incidents.png)
+![Query 5 Screenshot](demo/q5.png)
 
 ---
 
@@ -207,7 +207,7 @@ Comprehensive device analysis with advanced NULL handling:
 /api/q6?include_unlinked=1
 ```
 
-![Query 6 Screenshot](demo/q6-devices-analysis.png)
+![Query 6 Screenshot](demo/q6.png)
 
 ---
 
